@@ -1,0 +1,43 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Lección 1: Diagnóstico</title>
+<link rel="stylesheet" href="../assets/style.css"><body>
+<h1>Lección 1: Diagnóstico de 25 preguntas</h1>
+<p>Meta: saber dónde estás hoy en cada área para repartir tus ~5 h semanales. 25 preguntas (5 por área), formato EXANI-III de 3 opciones. <b>Sin calculadora, sin buscar</b>: adivinar cuenta, no se penalizan errores. Pulsa <b>Comenzar</b>: el cronómetro mide el total y cada pregunta. Al terminar, usa <b>Copiar resumen</b> y pégalo en el chat. (~30 min)</p>
+<p>Referencias: <a href="../reference/temario-exani-iii.html">temario</a> · <a href="../reference/plan-de-estudio.html">plan de estudio</a>.</p>
+<div id="quiz"></div>
+<p><b>Fuente principal:</b> <a href="../reference/guia-sustentante-exani-iii.pdf">Guía para el sustentante EXANI-III</a> (Ceneval, 2025), con ejemplos oficiales de cada área.</p>
+<p class="note">¿Algo no quedó claro? Pregúntale a tu profesor (el agente): puede explicarte cualquier respuesta.</p>
+<script src="../assets/quiz.js"></script>
+<script>
+renderQuiz(document.getElementById('quiz'),[
+{name:'Metodología de la investigación',questions:[
+{q:'Un estudio busca explicar fenómenos con mediciones objetivas y leyes generales. ¿Qué paradigma sigue?',opts:['Positivista','Interpretativo','Sociocrítico'],why:'El positivista asume una realidad objetiva medible; el interpretativo busca significados y el sociocrítico busca transformar.'},
+{q:'Se estudia si las horas de sueño afectan el rendimiento académico. ¿Cuál es la variable dependiente?',opts:['El rendimiento académico','Las horas de sueño','El grupo estudiado'],why:'La dependiente es el efecto que se mide; la independiente (horas de sueño) es la supuesta causa.'},
+{q:'La temperatura en grados Celsius es una variable de nivel...',opts:['de intervalo','nominal','ordinal'],why:'Tiene orden y distancias iguales, pero el cero no indica ausencia de temperatura: es intervalo.'},
+{q:'Un artículo que reporta los datos de un experimento hecho por sus propios autores es una fuente...',opts:['primaria','secundaria','terciaria'],why:'Las fuentes primarias contienen la información original; las secundarias la interpretan y las terciarias la compilan.'},
+{q:'Un instrumento que da resultados consistentes en mediciones repetidas tiene...',opts:['confiabilidad','validez de constructo','objetividad'],why:'La confiabilidad es la consistencia de los resultados; la validez es que mida lo que dice medir.'}]},
+{name:'Comprensión lectora',text:'<i>Durante siglos, los panaderos usaron la masa madre sin saber por qué funcionaba. Fue hasta el siglo XIX cuando Louis Pasteur demostró que las levaduras, organismos vivos microscópicos, transforman los azúcares en dióxido de carbono y alcohol. Este hallazgo no solo explicó el pan; permitió controlar la elaboración de vino y cerveza, y abrió el camino a la microbiología industrial. Sin embargo, el conocimiento práctico de los artesanos no desapareció: hoy, muchas panaderías combinan cultivos de laboratorio con recetas heredadas, porque la ciencia explica el proceso, pero la experiencia afina el resultado.</i>',questions:[
+{q:'¿Cuál es la idea central del texto?',opts:['La ciencia explicó una práctica antigua sin anular la experiencia','Pasteur inventó el pan de masa madre en el siglo XIX','Las panaderías actuales rechazan los métodos tradicionales'],why:'El texto termina contrastando ciencia y experiencia como complementarias.'},
+{q:'Según el texto, ¿qué producen las levaduras al transformar azúcares?',opts:['Dióxido de carbono y alcohol','Oxígeno puro y vinagre','Cultivos de laboratorio'],why:'Dato explícito en la segunda oración.'},
+{q:'En el texto, "afina" significa...',opts:['perfecciona','complica','reemplaza'],why:'"La experiencia afina el resultado" = lo mejora.'},
+{q:'Se infiere que antes de Pasteur los panaderos...',opts:['hacían buen pan sin conocer la causa','dominaban la microbiología','evitaban las levaduras vivas'],why:'El texto dice que usaban la masa madre sin saber por qué funcionaba.'},
+{q:'¿Cuál es el propósito del texto?',opts:['Mostrar que teoría y práctica se complementan','Criticar el trabajo de los artesanos','Anunciar un cultivo industrial nuevo'],why:'Presenta el hallazgo científico y la permanencia del saber artesanal.'}]},
+{name:'Redacción indirecta',questions:[
+{q:'Elija la oración correcta.',opts:['Los resultados del estudio fueron publicados ayer.','Los resultados del estudio fue publicado ayer.','Los resultado del estudio fueron publicados ayer.'],why:'El sujeto es plural, así que el verbo y el participio van en plural (concordancia sujeto-verbo).'},
+{q:'Elija la oración bien escrita.',opts:['Todavía no sé cuál es la razón.','Todavia no se cual es la razon.','Todavía no sé cual es la razón.'],why:'"Cuál" interrogativo lleva tilde aunque la pregunta sea indirecta; "sé" (verbo) también la lleva.'},
+{q:'Elija la puntuación correcta.',opts:['Sin embargo, los datos no confirmaron la hipótesis.','Sin embargo los datos, no confirmaron la hipótesis.','Sin, embargo los datos no confirmaron, la hipótesis.'],why:'El conector inicial se separa con coma; no se separa el sujeto del verbo.'},
+{q:'Los datos eran insuficientes; ___, se amplió la muestra.',opts:['por lo tanto','en cambio','por ejemplo'],why:'Se necesita un marcador de consecuencia.'},
+{q:'¿Qué versión es adecuada para una carta de exposición de motivos?',opts:['Me dirijo a ustedes para solicitar mi ingreso a la maestría.','Hola, quiero entrarle a la maestría, ojalá me acepten.','Su servidor suplica humildemente ser admitido en tan magna casa.'],why:'El registro debe ser formal y sobrio: ni coloquial ni exagerado (como en el ejemplo de la guía, p. 23).'}]},
+{name:'Pensamiento matemático',questions:[
+{q:'¿Cuánto es 2/3 + 3/4?',opts:['17/12','5/7','13/12'],why:'Denominador común 12: 8/12 + 9/12 = 17/12. Sumar numeradores y denominadores es un error típico.'},
+{q:'Si x + y = 10 y x − y = 4, ¿cuánto vale x?',opts:['7','6','3'],why:'Sumando las ecuaciones: 2x = 14, x = 7 (y = 3).'},
+{q:'Un triángulo rectángulo tiene catetos de 6 y 8. ¿Cuánto mide la hipotenusa?',opts:['10','14','12'],why:'Pitágoras: √(36 + 64) = √100 = 10.'},
+{q:'Al lanzar un dado justo, ¿cuál es la probabilidad de obtener un número primo?',opts:['1/2','1/3','2/3'],why:'Primos: 2, 3 y 5, es decir 3 de 6 casos = 1/2 (el 1 no es primo).'},
+{q:'¿De cuántas formas se pueden ordenar 4 libros distintos en un estante?',opts:['24','16','12'],why:'Permutaciones: 4! = 4·3·2·1 = 24.'}]},
+{name:'Inglés (nivel B2)',text:'<i>Antibiotic resistance occurs when bacteria evolve so that drugs no longer kill them. Overuse of antibiotics speeds up this process, which is why doctors now prescribe them more carefully.</i>',questions:[
+{q:'According to the text, why do doctors prescribe antibiotics more carefully?',opts:['Overuse accelerates resistance','Bacteria no longer exist','The drugs became cheaper'],why:'The text links overuse to faster resistance.'},
+{q:'She suggested that we ___ the experiment before submitting the report.',opts:['repeat','repeats','repeating'],why:'After "suggest that", English uses the base form (subjunctive): "that we repeat".'},
+{q:'Results that are "inconclusive" are...',opts:['unclear','incorrect','accepted'],why:'Inconclusive = not decisive enough to prove something.'},
+{q:'Despite ___ hard, he failed the exam.',opts:['studying','to study','studied'],why:'"Despite" is followed by a noun or a gerund (-ing).'},
+{q:'The method is fast; ___, it is less accurate than the older one.',opts:['however','therefore','moreover'],why:'"However" introduces a contrast; "therefore" a result; "moreover" an addition.'}]}
+]);
+</script></body></html>
